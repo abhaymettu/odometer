@@ -1,7 +1,7 @@
 {
   "kind": "project",
   "title": "odometer",
-  "gist": "A speedrun for training a small language model, with a meter where the clock would be. Every tensor operation costs ticks priced from its shape, so a laptop and a server stop at the same reading, and a record has to survive a rerun on fresh seeds.",
+  "gist": "Can a training speedrun score the same on a laptop and a server? A meter prices every tensor operation from its shape, so hardware only changes how soon you finish and a record has to survive a rerun on fresh seeds.",
   "summary": "Lets a person or a coding agent try to beat a training record on hardware they own, and lets anyone check a record from a clean clone.",
   "repo": "https://github.com/abhaymettu/odometer",
   "hero_image": {
@@ -41,7 +41,7 @@
   ],
   "site": {
     "eyebrow": "Training speedrun · 40 billion ticks · 6 agent attempts · MIT",
-    "blurb": "A speedrun where every tensor operation costs ticks priced from its shape, so hardware only buys finishing sooner. Coding agents took the record from 1.1555, the best recipe, to 1.0887 bits per byte, and 5 of 7 claims in the registered series cleared the record rule. The recipes were ported with an agent too and no person has run the track, so nothing here compares agents with people.",
+    "blurb": "Can a training speedrun score the same on a laptop and a server? odometer prices every tensor operation in ticks, so a record can be checked at home. Coding agents took the record from 1.1555 to 1.0887 bits per byte, and 5 of 7 of their claims cleared the record rule.",
     "group": "ml",
     "field": "ml"
   }
